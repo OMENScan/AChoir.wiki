@@ -31,3 +31,9 @@ SAY: 2. Now Switching To Remote Script... +
 SAY: +
 INI:&Map\Remoted.Acq
 8. Run AChoir with your new script: AChoir /ini:Remote.acq
+
+
+But... That's too Complicated!
+==============================
+
+OK... So optionally you could just copy your local install of Achoir to OneDrive, use Net Use to assign a drive letter, Make that drive your current drive, CD to the remote AChoir directory and run AChoir.exe.  That works too ;-)

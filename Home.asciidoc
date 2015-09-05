@@ -67,8 +67,8 @@ Actions are the thing you want to do.  Objects are the thing(s) you want to do t
 
 
 Here is a simple example:
-- Dir:\Test
-- Say:The Current Directory is: &Dir
+Dir:\Test +
+Say:The Current Directory is: &Dir
 
 
 In this example, a lot of things are going on.  First the &Dir object is being set by the DIR: action.  In addition, if that directory does not exist it will be created.  All directories are created RELATIVE to the directory Achoir was run from. doing this ensures consistency every time Achoir is run, and prevents one set of artifacts from stepping on another set.
@@ -77,9 +77,9 @@ The next statement (SAY:) then prints the text and &Dir object to both the scree
 
 
 Here is another Example:
-- ACQ:\Reg
-- FOR:C:\Users\NTUSER.DAT
-- SYS:XCopy &For "&Acq\NTUSER.DAT(&Num)" /H
+ACQ:\Reg +
+FOR:C:\Users\NTUSER.DAT +
+SYS:XCopy &For "&Acq\NTUSER.DAT(&Num)" /H +
 
 
 In this example our goal is to Copy all User NTUSER.DAT Registry files under the C:\USERS Directory. To do this we would use the "FOR:" Action and the &For Object.
@@ -98,10 +98,10 @@ Here is a list of all the Actions and Objects:
 Actions:
 ========
 * SAY:     Echo Text and Objects to the Screen and Logfile
-* INP:     Input from console. (INP:<Display This Text>). Display text and get input into variable &Inp
-- IMPORTANT NOTE: Longer input is TRUNCATED to 250 chars
-* INI:     SWITCH to another Script File (INI:F:\NewScript.Acq) 
-- Note: This WILL NOT RETURN to the calling script.
+* INP:     Input from console. (INP:<Display This Text>). Display text and get input into variable &Inp +
+IMPORTANT NOTE: Longer input is TRUNCATED to 250 chars
+* INI:     SWITCH to another Script File (INI:F:\NewScript.Acq) +
+Note: This WILL NOT RETURN to the calling script.
 * GET:     Get a file using HTTP
 * EXE:     Run a Program
 * SYS:     Execute a System Command
@@ -111,10 +111,7 @@ Actions:
 * FIL:     Set the &Fil object (File)
 * HSH:ACQ  Hash everything in the &ACQ directory and subdirectories
 * HSH:Dir  Hash everything in the &DIR directory and subdirectories
-* FOR:     Set the &FOR object.  This is a Looping object based on 
-         Files - For instance "FOR:C:\Users\*.DAT" will define
-         All *.DAT Files under C:\Users. In this way a single 
-         command can be run iteratively against all of these files. 
+* FOR:     Set the &FOR object.  This is a Looping object based on Files - For instance "FOR:C:\Users\*.DAT" will define All *.DAT Files under C:\Users. In this way a single command can be run iteratively against all of these files. 
 * CKY:     Check if a File exists. If it does, run until an "END:" action
 * CKN:     Check if a File does not exist. If it doesn't, run until an "END:" action
 * RC=:     If the Last GET:, SYS: or EXE: command was this return code run the statements until an END:

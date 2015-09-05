@@ -16,8 +16,8 @@ https://onedrive.live.com/?id=xxxxxxxxxx&cid=yyyyyyyyyy&group=0 +
 In this case, the Customer ID is "yyyyyyyyyy"
 2. Use OneDrive or Windows explorer to create an AChoir folder.
 3. Net Use (or create an AChoir script), to map to the OneDrive AChoir folder and Run the Toolkit Build (/BLD) for example: +
-C:\>net use x: https://d.docs.live.net/yyyyyyyyyy /user:MyUserName@msn.com
-4. Once the drive is mapped - Copy the AChoir installer to the X: drive and run it to install the toolkit on the X: (OneDrive) drive.
+C:\>net use x: https://d.docs.live.net/yyyyyyyyyy/AChoir /user:MyUserName@msn.com
+4. Once the drive is mapped - Copy the AChoir installer to the X: drive and run it to install the toolkit on the X: (OneDrive) drive under the AChoir folder.
 5. Move the "Remoted.ACQ" script from the \Scripts Directory to the AChoir Root Directory.
 6. Copy The AChoir.exe and "Remote.ACQ" to a USB or to the local Drive.
 7. Modify the Remote.ACQ script to Map and run from the OneDrive AChoir directory.  For Example: +

@@ -97,39 +97,39 @@ Here is a list of all the Actions and Objects:
 
 Actions:
 ========
-SAY:     Echo Text and Objects to the Screen and Logfile
-INP:     Input from console. (INP:<Display This Text>)
+* SAY:     Echo Text and Objects to the Screen and Logfile
+* INP:     Input from console. (INP:<Display This Text>)
          Display text and get input into variable &Inp 
          IMPORTANT NOTE: Longer input is TRUNCATED to 250 chars
-INI:     SWITCH to another Script File (INI:F:\NewScript.Acq)
+* INI:     SWITCH to another Script File (INI:F:\NewScript.Acq)
          Note: This WILL NOT RETURN to the calling script.
-GET:     Get a file using HTTP
-EXE:     Run a Program
-SYS:     Execute a System Command
-MAP:     Map to a remote drive share (\\<server>\<share>) and use 
+* GET:     Get a file using HTTP
+* EXE:     Run a Program
+* SYS:     Execute a System Command
+* MAP:     Map to a remote drive share (\\<server>\<share>) and use 
          it as the Acquisition Directory 
-ACQ:     Tell Achoir to create a unique Acquisition directory
-DIR:     Set the &Dir object and create the directory if needed
-FIL:     Set the &Fil object (File)
-HSH:ACQ  Hash everything in the &ACQ directory and subdirectories
-HSH:Dir  Hash everything in the &DIR directory and subdirectories
-FOR:     Set the &FOR object.  This is a Looping object based on 
+* ACQ:     Tell Achoir to create a unique Acquisition directory
+* DIR:     Set the &Dir object and create the directory if needed
+* FIL:     Set the &Fil object (File)
+* HSH:ACQ  Hash everything in the &ACQ directory and subdirectories
+* HSH:Dir  Hash everything in the &DIR directory and subdirectories
+* FOR:     Set the &FOR object.  This is a Looping object based on 
          Files - For instance "FOR:C:\Users\*.DAT" will define
          All *.DAT Files under C:\Users. In this way a single 
          command can be run iteratively against all of these files. 
-CKY:     Check if a File exists. If it does, run until an "END:" 
+* CKY:     Check if a File exists. If it does, run until an "END:" 
          action
-CKN:     Check if a File does not exist. If it doesn't, run until 
+* CKN:     Check if a File does not exist. If it doesn't, run until 
          an "END:" action
-RC=:     If the Last GET:, SYS: or EXE: command was this return code
+* RC=:     If the Last GET:, SYS: or EXE: command was this return code
          run the statements until an END:
-RC!:     If the Last GET:, SYS: or EXE: command was NOT this return code
+* RC!:     If the Last GET:, SYS: or EXE: command was NOT this return code
          run the statements until an END:
-RC>:     If the Last GET:, SYS: or EXE: command return code was >
+* RC>:     If the Last GET:, SYS: or EXE: command return code was >
          run the statements until an END:
-RC<:     If the Last GET:, SYS: or EXE: command return code was <
+* RC<:     If the Last GET:, SYS: or EXE: command return code was <
          run the statements until an END:
-END:     End Conditional Statement execution.
+* END:     End Conditional Statement execution.
 
 
 

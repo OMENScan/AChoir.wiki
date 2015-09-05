@@ -139,8 +139,8 @@ Objects:
 
 
 *Here are the Command Line Options:* 
-* /HELP - Help +
-* /BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit) +
+*/HELP - Help 
+*/BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit) +
 Note: This option WILL NOT Create an Acquisition Base Directory - BE AWARE!
 * /RUN  - Run the AChoir.ACQ Script to do a Live Acquisition +
 This option WILL Create a Base Acquisition Directory

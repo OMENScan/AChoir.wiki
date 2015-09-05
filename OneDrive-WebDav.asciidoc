@@ -26,8 +26,8 @@ In this case, the Customer ID is "yyyyyyyyyy"
 7. Modify the Remote.ACQ script to Map and run from the OneDrive AChoir directory.  For Example: +
 SAY: Mapping Remote Drive... +
 MAP:https://d.docs.live.net/yyyyyyyyyy/Achoir +
-SAY:+
+SAY: +
 SAY: 2. Now Switching To Remote Script... +
-SAY:+
+SAY: +
 INI:&Map\Remoted.Acq
 8. Run AChoir with your new script: AChoir /ini:Remote.acq

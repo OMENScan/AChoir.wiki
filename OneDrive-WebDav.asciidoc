@@ -36,4 +36,4 @@ INI:&Map\Remoted.Acq
 But... That's too Complicated!
 ==============================
 
-OK... So optionally you could just copy your local install of Achoir to OneDrive, use Net Use to assign a drive letter, Make that drive your current drive, CD to the remote AChoir directory and run AChoir.exe.  That works too ;-)
+OK... So optionally you could just copy your local install of Achoir to OneDrive, use Net Use to assign a drive letter, Make that drive your current drive, CD to the remote AChoir directory and run AChoir.exe from there.  That works too ;-)

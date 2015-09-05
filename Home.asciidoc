@@ -66,7 +66,7 @@ The Achoir scripting language has two primary concepts:
 Actions are the thing you want to do.  Objects are the thing(s) you want to do the Actions against.  Actions always start in column 1, they are three letters folowed by a colon(:).  Objects Can go anywhere and start with an ampersand(&) followed by three letters.
 
 
-*Here is a simple example:*
+*Here is a simple example:* +
 Dir:\Test +
 Say:The Current Directory is: &Dir
 
@@ -76,7 +76,7 @@ In this example, a lot of things are going on.  First the &Dir object is being s
 The next statement (SAY:) then prints the text and &Dir object to both the screen, and a unique LogFile for each run. 
 
 
-*Here is another Example:*
+*Here is another Example:* +
 ACQ:\Reg +
 FOR:C:\Users\NTUSER.DAT +
 SYS:XCopy &For "&Acq\NTUSER.DAT(&Num)" /H +
@@ -92,7 +92,7 @@ The next (SYS:) statement can then copy all of those files to the &Acq directory
 
 
 
-Here is a list of all the Actions and Objects:
+*Here is a list of all the Actions and Objects:*
 
 
 Actions:
@@ -138,7 +138,7 @@ Objects:
 
 
 
-Here are the Command Line Options:
+*Here are the Command Line Options:* 
 * /HELP - Help
 * /BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit) +
 Note: This option WILL NOT Create an Acquisition Base Directory - BE AWARE!

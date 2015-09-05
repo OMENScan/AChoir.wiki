@@ -66,7 +66,7 @@ The Achoir scripting language has two primary concepts:
 Actions are the thing you want to do.  Objects are the thing(s) you want to do the Actions against.  Actions always start in column 1, they are three letters folowed by a colon(:).  Objects Can go anywhere and start with an ampersand(&) followed by three letters.
 
 
-Here is a simple example:
+*Here is a simple example:*
 Dir:\Test +
 Say:The Current Directory is: &Dir
 
@@ -76,7 +76,7 @@ In this example, a lot of things are going on.  First the &Dir object is being s
 The next statement (SAY:) then prints the text and &Dir object to both the screen, and a unique LogFile for each run. 
 
 
-Here is another Example:
+*Here is another Example:*
 ACQ:\Reg +
 FOR:C:\Users\NTUSER.DAT +
 SYS:XCopy &For "&Acq\NTUSER.DAT(&Num)" /H +
@@ -139,17 +139,16 @@ Objects:
 
 
 Here are the Command Line Options:
- /HELP - Help
- /BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit)
-         Note: This option WILL NOT Create an Acquisition Base Directory - BE AWARE!
- /RUN  - Run the AChoir.ACQ Script to do a Live Acquisition
-         This option WILL Create a Base Acquisition Directory
- /INI:<File Name>  - Run the <File Name> script instead of AChoir.ACQ
-         This Option WILL NOT Create a Base Acquisition Directory
-         Use the ACQ: action to create the Base Acquisition Directory if you want one. 
- /DRV:<x:> - Set the &DRV parameter
-         This option is designed to allow you to build dead-box scripts,
-         and specify a drive variable (the drive letter that has been mounted).
+* /HELP - Help
+* /BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit) +
+Note: This option WILL NOT Create an Acquisition Base Directory - BE AWARE!
+* /RUN  - Run the AChoir.ACQ Script to do a Live Acquisition +
+This option WILL Create a Base Acquisition Directory
+* /INI:<File Name>  - Run the <File Name> script instead of AChoir.ACQ +
+This Option WILL NOT Create a Base Acquisition Directory +
+Use the ACQ: action to create the Base Acquisition Directory if you want one. 
+* /DRV:<x:> - Set the &DRV parameter +
+This option is designed to allow you to build dead-box scripts, and specify a drive variable (the drive letter that has been mounted).
 
 
 

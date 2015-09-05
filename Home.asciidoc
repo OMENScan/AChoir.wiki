@@ -157,6 +157,7 @@ This option is designed to allow you to build dead-box scripts, and specify a dr
 
 
 Artifacts that AChoir itself generates:
+=======================================
 Achoir itself will generate a few files.  These are meant to increase non-repudiation
 and make the artifacts easier to use.
 

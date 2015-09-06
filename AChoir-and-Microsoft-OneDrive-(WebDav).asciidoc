@@ -3,6 +3,8 @@ Using AChoir with Microsoft OneDrive
 
 Microsoft's OneDrive supports WebDav.  
 
+*IMPORTANT NOTE: Be aware that OneDrive has File Size Limits that make capturing some artifacts impossible (such as a memory dump or $MFT dump*
+
 This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with OneDrive.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Microsoft OneDrive.  This is admittedly slow (VERY slow), but has several advantages:
 
 * It can be run over HTTPS

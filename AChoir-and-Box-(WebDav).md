@@ -3,7 +3,7 @@ Using AChoir with Box
 
 Box supports WebDav.  
 
-*IMPORTANT NOTE: Be aware that Box has File Size Limits that make capturing some artifacts impossible (such as a memory dump or $MFT dump*
+*IMPORTANT NOTE: Be aware that Box has File Size Limits that make capturing some artifacts impossible (such as a memory dump or $MFT dump)*
 
 This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with Box.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Box.  This is admittedly slower than running it from a local drive (a lot slower), but has several advantages:
 

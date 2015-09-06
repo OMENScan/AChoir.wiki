@@ -1,9 +1,9 @@
 Using AChoir with Microsoft OneDrive
 ====================================
 
-Microsoft's OneDrive supports WebDav.  
+*IMPORTANT NOTE: Be aware that OneDrive has File Size Limits that make capturing some artifacts impossible (such as a large memory dump). Also note that the network speed, Artifact size, and the specific forensic utility being used can also affect the likely success or failure of gathering artifacts over WebDAV.  For these reasons I am currently recommending that local acquisition using a disk drive is the most reliable method to use AChoir.  Having said that:*
 
-*IMPORTANT NOTE: Be aware that OneDrive has File Size Limits that make capturing some artifacts impossible (such as a large memory dump)*
+Microsoft's OneDrive supports WebDav.  
 
 This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with OneDrive.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Microsoft OneDrive.  This is admittedly slow (VERY slow), but has several advantages:
 

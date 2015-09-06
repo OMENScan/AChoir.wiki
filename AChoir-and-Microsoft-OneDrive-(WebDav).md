@@ -5,7 +5,7 @@ Using AChoir with Microsoft OneDrive
 
 Microsoft's OneDrive supports WebDav.  
 
-This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with OneDrive.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Microsoft OneDrive.  This is admittedly slow (VERY slow), but has several advantages:
+This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with OneDrive.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Microsoft OneDrive.  This is admittedly slow (VERY slow), and less reliable - but has some advantages:
 
 * It can be run over HTTPS
 * An AChoir Toolkit can be HOSTED and RUN from a "Cloud" drive

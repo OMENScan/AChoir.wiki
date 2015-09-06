@@ -1,11 +1,11 @@
 Using AChoir with Box
-====================================
+=====================
 
-Box supports WebDav.  
+*IMPORTANT NOTE: Be aware that Box has File Size Limits that make capturing some artifacts impossible (such as a memory dump or $MFT dump). Also note that the network speed, Artifact size, and the specific forensic utility being used can also affect the likely success or failure of gathering artifacts over WebDAV.  For these reasons I am currently recommending that local acquisition using a disk drive is the most reliable method to use AChoir.  Having said that:*
 
-*IMPORTANT NOTE: Be aware that Box has File Size Limits that make capturing some artifacts impossible (such as a memory dump or $MFT dump)*
+Box supports WebDav. 
 
-This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with Box.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Box.  This is admittedly slower than running it from a local drive (a lot slower), but has several advantages:
+This means that the Win32 API calls that AChoir uses to "MAP:" external (network) drives, will also work with Box.  Simply put: AChoir can be RUN FROM and SAVE IT'S ARTIFACTS TO Box.  This is admittedly slower (and less reliable) than running it from a local drive (a lot slower), but has several advantages:
 
 * It can be run over HTTPS
 * An AChoir Toolkit can be HOSTED and RUN from a "Cloud" drive

@@ -34,3 +34,15 @@ Next, Copy AChoir.exe and Remote.ACQ to a USB drive or to the local disk drive o
 ask until it can succesfully map a remote drive.
 
 To make this even easier, you can rename Remote.ACQ to AChoir.ACQ, which will make it the default script - Meaning that by just typing in "AChoir", Achoir will run the remote acquisition script.
+
+Or use the command line:
+========================
+AChoir can also do Remote Acquisition without a local Script file.  To do this, use AChoir's command line options: /USR:, /PWD:, and /MAP:.  
+
+Note: If you choose not to enter a Password (/PWD:) or UserId (/USR:) on the AChoir command line, Windows will prompt you for them.  So /USR: and /PWD: are optional.
+
+Using these options from the command line works differently than if they are in an AChoir Script file.  I did this so that AChoir can be run completely with a single executable and no local Script file.
+
+The main difference between putting MAP: in a script and running AChoir with the /MAP: command line option is that /MAP: will map a remote drive and make it both the Acquisition drive (&ACQ) AND the Current Directory (&DIR).  This allows remote Acquisition to function exactly like Local Acquisition - It will Default to AChoir.ACQ on the remote drive, and those scripts will work exactly the same whether they are local or remote.
+
+My goal is to allow for completely remote acquisition to a central server using something like Sysinternals PSExec.  It should also allow for a remote Acquisition to map back to the Incident Responder's machine, run the acquisition utilities from the Responder's machine, and save artifacts to the Responder's mapped hard drive.

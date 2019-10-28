@@ -1,4 +1,4 @@
-# AChReport
+# AChReport - AChoir Report Writer
 A Python based Report Writer for AChoir
 
 I have had a difficult time finding a simple solution that can take the most common Windows artifacts and present them in a simple way, in order to get a quick, general idea of what has happened on a machine.

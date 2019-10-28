@@ -25,7 +25,6 @@ I believe that this process of re-inventing the wheel over and over again is jus
 That's why I wrote AChoir.
 
 
-
 So How is AChoir different?
 ===========================
 AChoir has several goals:
@@ -63,7 +62,6 @@ like hashing and Raw NTFS File Copy.  In this way we are creating both a consist
 framework and a scripting language that is targeted specifically at Live Acquisition.
 
 
-
 So Isn't This Just another Scripting Language?  I can do that already.
 ======================================================================
 I would say, you could almost everything Achoir does with any scripting language - If that 
@@ -88,15 +86,18 @@ The Achoir scripting language has two primary concepts:
 Actions are the thing you want to do.  Objects are the thing(s) you want to do the Actions 
 against.  Actions always start in column 1, they are three letters folowed by a colon(:).
 
-  Note:As of AChoir v0.99 Actions can be indented using tabs or spaces.
+```
+Note:As of AChoir v0.99 Actions can be indented using tabs or spaces.
+```
 
 Objects Can go anywhere and start with an ampersand(&) followed by three letters.
 
 
 Here is a simple example:
+```
 Dir:\Test
 Say:The Current Directory is: &Dir
-
+```
 
 In this example, a lot of things are going on.  First the &Dir object is being set by the DIR: 
 action.  In addition, if that directory does not exist it will be created.  All directories are 
@@ -108,9 +109,10 @@ LogFile for each run.
 
 
 Here is another Example:
-
+```
 ACQ:\Reg
 NCP:"C:\Users\*\NTUSER.DAT" "&Acq"
+```
 
 
 In this example our goal is to Copy all User NTUSER.DAT Registry files under the C:\USERS Directory.
@@ -128,7 +130,7 @@ C:\Users (Note: wildcards are also valid) into the &Acq directory.
 
 Here is a list of all the Actions and Objects:
 
-
+```
 Actions:
 ========
 SET:Cache=Local Used in Conjunction with SMB (MAP:) collections 
@@ -363,9 +365,10 @@ XIT:<Exit Command>
 MAX:nnnnnnnnn 
          Maximum File Size (And Memory Allocation) For NTFS Raw Copy
          - Default is 999999999 (1GB)
+```
 
 
-
+```
 Objects:
 ========
 &Dir     The Current Directory Object
@@ -400,9 +403,11 @@ Objects:
 
 %<variable>% - AChoir can also expand the native DOS/Windows Environment Variables
  Note: To use a native % (prevent expansion) in a script, use %% 
+```
 
 
 Here are the Command Line Options:
+```
 /HELP - Help
 /BLD  - Run the Build.ACQ Script (Build the AChoir Toolkit)
         Note: This option WILL NOT Create an Acquisition Base Directory - BE AWARE!
@@ -434,19 +439,21 @@ Here are the Command Line Options:
 /VR0: - /VR9:  
       Set the &VR0 - &VR9 variables from the command line.  These can be used 
       to pass variables to the AChoir Scripts.
+```
 
-
+```
 A note about Conditonal Logic 
 (CKY:, 64B:, 32B:, CKN:, RC=:, RC!:, RC>:, RC<:, END:, LBL:, JMP:, VER:)
-----------
+
 Conditional Logic doesn't make much sense in Interactive Mode (/CON), but you may want to know 
 these various conditions.  AChoir is coded to give the results of these comparisons in 
 Interactive Mode, and to take Conditional Action in regular Scripted Mode.  In Interactive Mode
 Achoir WILL NOT take conditional action.
+```
 
-
+```
 A note about Syslogging
-----------
+
 By default Syslogging is turned OFF - This is in keeping with my desire to keep the AChoir
 footprint minimal, and have as little impact on the target machine as possible.  In some cases
 however, the need run and track AChoir across many machines overides the above.
@@ -456,10 +463,11 @@ is currently written to have three logging levels (none, min, max). Please note 
 Syslogging capability is just a way to monitor the progress of AChoir, and it does not log 
 extensively like the local log.  Continue to use the local log to get a full picture of everything
 AChoir has done (including errors).
+```
 
-
+```
 A note about Case Information (/CSE, CSE:GET, CSE:SAY)
-----------
+
 To avoid any accidental confusion about Case information (that may jeopardize non-repudiation),
 I have coded AChoir to disallow changing Case information after it has been displayed. Some may
 find this draconian, but it is important to avoid ambiguity when doing forensic analysis, so 
@@ -467,10 +475,12 @@ I have chosen to disallow changing Case information even if the default settings
 
 Also Note: Case Information is entirely optional - You can use AChoir without entering any 
            Case Information, and this is the default (so AChoir can run fully unattended)
+```
 
 
+```
 A note about NTP (NTP: and &NTP)
-----------
+
 Achoir can query an NTP server to display the Accurate Time.  This is most useful when identifying
 Time Drift when gathering artifacts. For Example: 
 
@@ -486,10 +496,12 @@ BY DEFAULT NONE of the default/provided scripts use NTP.  This is for three reas
 
 AChoir's NTP client may be useful in many situations to identify Time Drift, but please take
 into account the issues above before using this function.
+```
 
 
+```
 A note about EXE: EXA: and EXB:
-----------
+
 Under normal circumstances I recommend using EXE: to execute programs, it is much easier to 
 control the script when things are run sequentially, but in cases where there may be several 
 machines running AChoir, or Execution Time is limited or important, one may want to run 
@@ -500,10 +512,12 @@ Use EXA: and EXB: judiciously, bearing in mind that NOT ONLY will they complete 
 times, but the AChoir Script ITSELF will continue to run as these programs also run in 
 parrallel.  In fact, AChoir could even complete and exit while these programs are still 
 executing.  This can have major implications for your AChoir scripts. 
+```
 
 
+```
 A note about System32 File ReDirection:
-----------
+
 When Non-Native programs (for instance 32 bit programs on 64 Bit Windows) are run, the 
 Operating System will redirect files located in the %SystemRoot%\System32 directory to 
 a different directory.  This directory can be different based on circumstances, but its
@@ -519,10 +533,11 @@ simple: If we are running AChoir on an endpoint, we may be interested in BOTH th
 32Bit artifacts AND the 64Bit artifacts.  Since BOTH can be present, and BOTH may 
 be relevant to an investigation, AChoir will always try to get both artifacts if 
 it can.
+```
 
-
+```
 A note about /GET:
-------
+
 The /GET: Option will get a file using HTTP (HTTPS is not supported).  This is a way
 to get a file from a Web Server that will be used in the acquisition.  This can be
 used in a multitude of ways - but the most obvious is to host an AChoir Script on 
@@ -530,10 +545,12 @@ a Web Server, download it and run it.
 
 This would look like:
 achoir /get:http://192.168.1.1/Test1.txt /ini:Test1.txt
+```
 
 
+```
 A note about FOR:
-------
+
 In order to allow both current directory searches and current+subdirectory searches
 I have come up with the following nomenclature:
 
@@ -543,18 +560,21 @@ I have come up with the following nomenclature:
   the CURRENT directory.
 
 I believe this is the easiest way to support both types ofsearches. 
+```
 
 
+```
 A note about SET:TRIM=<yes> or <No>
-------
+
 Achoir is designed to work with Built in DOS utilities and commands.  I have found that 
 Redirecting output to a file can OFTEN add eroneous spaces which then make parsing 
 difficult. To overcome that, I have added the ability to Trim or Not Trim &For and &Lst
 file enumeration.  Trimming is on by default, but if you don't want it, you can turn it off.
+```
 
-
+```
 A note about LZNT1 Decompression
-----------
+
 Building a working LZNT1 decompressor has been a huge challenge.  With the addition of 
 Yogesh Khatri's bug fixes, I believe it is now stable.  Nonetheless, I am leaving in the 
 LZNT1 decompressor fallback:
@@ -575,6 +595,7 @@ You can therefore have up to 3 copies of the same file:
 If you are concerned with Forensic soundness, you can TURN OFF the OS Copy routine using the SET:NCP=RAWONLY option in AChoir.  This may mean that you will not have a working/readable file, and you will need to extract that file using another means.
 
 I am continually working on the LZNT1 decompressor to make it more resilient to errors.
+```
 
 
 Artifacts that AChoir itself generates:

@@ -396,7 +396,8 @@ Objects:
 &FNM     Each &FOR File Name (Without Path)
 &VR0 - &VR9  Variables set by the VR0: - VR9: Actions
 &CN0 - &CN9  Counters set and incremented/decremented by the CN0: - CN9: Actions
-&CNR     AFTER using the &FOR or &LST variable the number of records counted is stored here
+&CNR     AFTER using the &FOR or &LST variable the number of records counted is 
+         stored here
 &VCK     Results of last Volume Check (VCK:<x:\>
 &MEM     System Memory 
 &DSA     Disk Space Available
@@ -592,7 +593,9 @@ You can therefore have up to 3 copies of the same file:
 * Uncompressed file created by AChoir LZNT1 decompressor (LX)
 * Uncompressed file using standard OS Copy (decompress through the OS)
 
-If you are concerned with Forensic soundness, you can TURN OFF the OS Copy routine using the SET:NCP=RAWONLY option in AChoir.  This may mean that you will not have a working/readable file, and you will need to extract that file using another means.
+If you are concerned with Forensic soundness, you can TURN OFF the OS Copy routine using the 
+SET:NCP=RAWONLY option in AChoir.  This may mean that you will not have a working/readable file, 
+and you will need to extract that file using another means.
 
 I am continually working on the LZNT1 decompressor to make it more resilient to errors.
 ```
@@ -652,12 +655,13 @@ saved in the MCpFile.
 
 
 Acknowledgements:
-IMPORTANT NOTE: I could not have implemented the NTFS Raw Copy Function without the Excellent NTFS tutorial at:
+IMPORTANT NOTE: I could not have implemented the NTFS Raw Copy Function without the Excellent 
+NTFS tutorial at:
 
 http://www.installsetupconfig.com/win32programming/windowsvolumeapis1index.html<br>
 
-Much of the code in the Achoir NTFS Raw Copy function is directly from this tutorial.  And I want to publicly thank 
-them for making this example code available.
+Much of the code in the Achoir NTFS Raw Copy function is directly from this tutorial.  And I want to 
+publicly thank them for making this example code available.
 
 AChoir also heavily uses the LZNT1 decompression code from ReactOS at:
 https://doxygen.reactos.org/d0/dd2/sdk_2lib_2rtl_2compress_8c_source.html
